@@ -1,0 +1,4 @@
+Error: Your Disk Full. Please Clean up
+Info: Started
+Warning: Low Memory
+Error: File Missing
